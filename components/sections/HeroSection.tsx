@@ -19,13 +19,16 @@ export default function HeroSection() {
       id="home"
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
     >
-      {/* ─── Background Image (replace /hero-bg.jpg in /public) ─── */}
+      {/* ─── Background Image (Responsive) ─── */}
       <div className="absolute inset-0">
-        <img
-          src="/hero-bg.jpg"
-          alt="A to Z Travels hero background"
-          className="w-full h-full object-cover object-center"
-        />
+        <picture>
+          <source media="(max-width: 639px)" srcSet="/hero-bg-mobile.png" />
+          <img
+            src="/hero-bg.jpg"
+            alt="A to Z Travels hero background"
+            className="w-full h-full object-cover object-center"
+          />
+        </picture>
       </div>
 
       {/* ─── Gradient overlay — keeps text readable over any photo ─── */}
