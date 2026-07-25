@@ -1,7 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { MessageCircle, Phone, ChevronDown } from "lucide-react";
+import { MessageCircle, ChevronDown } from "lucide-react";
+import Image from "next/image";
 import { CONTACT_INFO } from "@/lib/data";
 
 export default function HeroSection() {
@@ -18,8 +19,17 @@ export default function HeroSection() {
       id="home"
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
     >
-      {/* Background Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#0A3D91] via-[#0c4db5] to-[#1a6ee8]" />
+      {/* ─── Background Image (replace /hero-bg.jpg in /public) ─── */}
+      <div className="absolute inset-0">
+        <img
+          src="/hero-bg.jpg"
+          alt="A to Z Travels hero background"
+          className="w-full h-full object-cover object-center"
+        />
+      </div>
+
+      {/* ─── Gradient overlay — keeps text readable over any photo ─── */}
+      <div className="absolute inset-0 bg-black/40 bg-gradient-to-br from-[#0A3D91]/60 via-[#0c4db5]/50 to-[#1a6ee8]/40" />
 
       {/* Animated Background Blobs */}
       <div className="absolute inset-0 overflow-hidden">
@@ -36,7 +46,7 @@ export default function HeroSection() {
         <motion.div
           animate={{ y: [-20, 20, -20] }}
           transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute top-1/2 right-1/4 w-64 h-64 rounded-full bg-white/3 blur-2xl"
+          className="absolute top-1/2 right-1/4 w-64 h-64 rounded-full bg-white/5 blur-2xl"
         />
       </div>
 
@@ -67,7 +77,7 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.4, duration: 0.7 }}
-          className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-6"
+          className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-6 drop-shadow-2xl"
         >
           Your Complete
           <span className="block text-secondary drop-shadow-lg">
@@ -80,7 +90,7 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6, duration: 0.6 }}
-          className="text-base sm:text-lg md:text-xl text-blue-100 max-w-3xl mx-auto mb-10 leading-relaxed"
+          className="text-base sm:text-lg md:text-xl text-white font-medium max-w-3xl mx-auto mb-10 leading-relaxed drop-shadow-lg"
         >
           Flights • Trains • Buses • Hotels
           <br className="hidden sm:block" />
@@ -92,7 +102,7 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8, duration: 0.6 }}
-          className="flex flex-col xs:flex-row gap-3 sm:gap-4 justify-center mb-10 sm:mb-14 w-full max-w-sm sm:max-w-none mx-auto"
+          className="flex flex-col sm:flex-row gap-4 justify-center mb-10 sm:mb-14 w-full max-w-sm sm:max-w-none mx-auto"
         >
           <motion.button
             whileHover={{ scale: 1.05 }}

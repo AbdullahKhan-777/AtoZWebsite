@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { SERVICES } from "@/lib/data";
 import SectionHeading from "@/components/ui/SectionHeading";
 import AnimatedSection from "@/components/ui/AnimatedSection";
@@ -45,16 +46,20 @@ export default function ServicesSection() {
                 transition={{ type: "spring", stiffness: 300, damping: 20 }}
                 className="group bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col h-full"
               >
-                {/* Icon Header */}
-                <div
-                  className={`h-28 flex items-center justify-center bg-gradient-to-br ${service.color} relative overflow-hidden`}
-                >
-                  {/* Decorative circles */}
-                  <div className="absolute -top-4 -right-4 w-20 h-20 rounded-full bg-white/10" />
-                  <div className="absolute -bottom-4 -left-4 w-16 h-16 rounded-full bg-white/10" />
-                  <span className="text-5xl relative z-10 drop-shadow-lg">
+                {/* Image Header */}
+                <div className="h-48 relative overflow-hidden bg-gray-100">
+                  <Image
+                    src={service.image}
+                    alt={service.title}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }}
+                  />
+                  {/* Icon badge */}
+                  <div className="absolute top-4 right-4 w-10 h-10 rounded-full flex items-center justify-center bg-white shadow-lg text-xl z-10">
                     {service.icon}
-                  </span>
+                  </div>
                 </div>
 
                 {/* Content */}

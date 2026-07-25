@@ -23,7 +23,7 @@ export default function Footer() {
       {/* Top CTA Band */}
       <div className="bg-primary py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
-          <div>
+          <div className="text-center md:text-left">
             <h3 className="text-white text-xl font-bold">Ready to Plan Your Trip?</h3>
             <p className="text-blue-200 text-sm mt-1">Contact us today for the best travel deals</p>
           </div>
@@ -65,7 +65,7 @@ export default function Footer() {
               </div>
             </a>
             <p className="text-sm text-gray-400 leading-relaxed mb-5">
-              Your complete travel partner for flights, trains, buses, hotels, visa, passport, and more. Making travel easy since day one.
+              Your complete travel partner for flights, trains, buses, and hotel bookings. Making travel easy and affordable.
             </p>
             <div className="flex gap-3">
               {[
@@ -159,8 +159,7 @@ export default function Footer() {
                 <Clock size={16} className="text-secondary mt-0.5 flex-shrink-0" />
                 <div>
                   <p className="text-xs text-gray-500 mb-0.5">Working Hours</p>
-                  <p className="text-sm text-gray-300">{CONTACT_INFO.workingHours.weekdays}</p>
-                  <p className="text-sm text-gray-300">{CONTACT_INFO.workingHours.sunday}</p>
+                  <p className="text-sm text-gray-300">{CONTACT_INFO.workingHours.everyday}</p>
                 </div>
               </li>
             </ul>

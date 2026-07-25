@@ -93,7 +93,7 @@ export default function Navbar() {
                     onClick={(e) => handleNavClick(e, link.href)}
                     className={`relative px-3 py-2 text-sm font-medium rounded-lg transition-all duration-200 ${
                       isActive
-                        ? "text-primary"
+                        ? isScrolled ? "text-primary font-bold" : "text-white font-bold"
                         : isScrolled
                         ? "text-gray-700 hover:text-primary"
                         : "text-white/90 hover:text-white"
@@ -115,7 +115,11 @@ export default function Navbar() {
             <div className="hidden lg:flex items-center gap-2">
               <a
                 href={`tel:${CONTACT_INFO.phone.replace(/\s/g, "")}`}
-                className="flex items-center gap-2 px-4 py-2 rounded-full border-2 border-primary text-primary hover:bg-primary hover:text-white transition-all duration-200 text-sm font-semibold"
+                className={`flex items-center gap-2 px-4 py-2 rounded-full border-2 transition-all duration-200 text-sm font-semibold ${
+                  isScrolled
+                    ? "border-primary text-primary hover:bg-primary hover:text-white"
+                    : "border-white text-white hover:bg-white hover:text-primary"
+                }`}
               >
                 <Phone size={14} />
                 Call Now

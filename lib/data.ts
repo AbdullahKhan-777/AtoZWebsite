@@ -22,8 +22,7 @@ export const CONTACT_INFO = {
   email: "atoztravels7070@gmail.com",
   address: "India",
   workingHours: {
-    weekdays: "Mon – Sat: 9:00 AM – 8:00 PM",
-    sunday: "Sun: 10:00 AM – 5:00 PM",
+    everyday: "Everyday: 10:00 AM – 10:00 PM",
   },
 };
 
@@ -239,7 +238,7 @@ export const FAQ_ITEMS = [
   {
     question: "What are your working hours?",
     answer:
-      "We're available Monday to Saturday from 9 AM to 8 PM, and Sunday from 10 AM to 5 PM. For urgent matters, you can always reach us on WhatsApp.",
+      "We're available every day from 10 AM to 10 PM. For urgent matters, you can always reach us on WhatsApp.",
   },
   {
     question: "Do you book both domestic and international flights?",

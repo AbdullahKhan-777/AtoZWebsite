@@ -64,7 +64,7 @@ export default function ContactSection() {
     {
       icon: Clock,
       label: "Working Hours",
-      value: "Mon–Sat: 9AM–8PM",
+      value: "Everyday: 10AM–10PM",
       href: "#",
       color: "text-secondary bg-yellow-50",
     },

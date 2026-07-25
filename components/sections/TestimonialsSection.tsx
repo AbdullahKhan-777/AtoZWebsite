@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Star } from "lucide-react";
+import Image from "next/image";
 import { TESTIMONIALS } from "@/lib/data";
 import SectionHeading from "@/components/ui/SectionHeading";
 import AnimatedSection from "@/components/ui/AnimatedSection";
@@ -20,17 +21,18 @@ function StarRating({ rating }: { rating: number }) {
   );
 }
 
-// Avatar placeholder with initials
-function Avatar({ name }: { name: string }) {
-  const initials = name.split(" ").map((n) => n[0]).join("").slice(0, 2);
-  const colors = [
-    "bg-primary", "bg-secondary", "bg-accent",
-    "bg-purple-500", "bg-pink-500", "bg-teal-500",
-  ];
-  const colorIdx = name.charCodeAt(0) % colors.length;
+// Avatar with real image
+function Avatar({ name, avatar }: { name: string; avatar: string }) {
   return (
-    <div className={`w-12 h-12 rounded-full ${colors[colorIdx]} flex items-center justify-center text-white font-bold text-sm flex-shrink-0`}>
-      {initials}
+    <div className="w-12 h-12 rounded-full relative overflow-hidden bg-gray-100 flex-shrink-0 border-2 border-white shadow-sm">
+      <Image
+        src={avatar}
+        alt={name}
+        fill
+        sizes="48px"
+        className="object-cover"
+        onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }}
+      />
     </div>
   );
 }
@@ -71,7 +73,7 @@ export default function TestimonialsSection() {
 
                 {/* Author */}
                 <div className="flex items-center gap-3 pt-4 border-t border-gray-100">
-                  <Avatar name={t.name} />
+                  <Avatar name={t.name} avatar={t.avatar} />
                   <div>
                     <div className="font-bold text-gray-900 text-sm">{t.name}</div>
                     <div className="text-xs text-gray-500">{t.location}</div>
