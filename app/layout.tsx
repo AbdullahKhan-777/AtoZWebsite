@@ -58,8 +58,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={inter.variable}>
-      <body className="font-sans antialiased bg-background text-gray-900">
+    <html lang="en" className={`${inter.variable} overflow-x-hidden`}>
+      <body className="font-sans antialiased bg-background text-gray-900 overflow-x-hidden w-full">
         {children}
       </body>
     </html>
