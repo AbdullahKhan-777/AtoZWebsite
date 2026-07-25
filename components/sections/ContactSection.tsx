@@ -116,7 +116,7 @@ export default function ContactSection() {
 
           {/* Right — Form */}
           <AnimatedSection className="lg:col-span-3" delay={0.2} direction="right">
-            <div className="bg-[#F8FAFC] rounded-3xl p-8 border border-gray-100 shadow-sm">
+            <div className="bg-[#F8FAFC] rounded-3xl p-5 sm:p-8 border border-gray-100 shadow-sm">
               <h3 className="text-xl font-bold text-gray-900 mb-6">Send Us a Message</h3>
 
               {submitted ? (

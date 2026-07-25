@@ -49,7 +49,7 @@ export default function HeroSection() {
       />
 
       {/* Content */}
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-24">
+      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-28 pb-16 sm:py-24">
         {/* Badge */}
         <motion.div
           initial={{ opacity: 0, y: -20 }}
@@ -92,7 +92,7 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8, duration: 0.6 }}
-          className="flex flex-col sm:flex-row gap-4 justify-center mb-14"
+          className="flex flex-col xs:flex-row gap-3 sm:gap-4 justify-center mb-10 sm:mb-14 w-full max-w-sm sm:max-w-none mx-auto"
         >
           <motion.button
             whileHover={{ scale: 1.05 }}
@@ -120,7 +120,7 @@ export default function HeroSection() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1, duration: 0.8 }}
-          className="grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-2xl mx-auto"
+          className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-6 max-w-2xl mx-auto"
         >
           {[
             { value: "5000+", label: "Happy Travelers" },

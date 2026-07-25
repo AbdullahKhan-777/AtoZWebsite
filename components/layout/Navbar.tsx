@@ -60,15 +60,15 @@ export default function Navbar() {
             : "bg-transparent"
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-18 py-3">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between py-2 sm:py-3">
             {/* Logo */}
             <a
               href="#home"
               onClick={(e) => handleNavClick(e, "#home")}
               className="flex items-center group"
             >
-              <div className="w-16 h-16 rounded-full overflow-hidden bg-white border-2 border-white/40 shadow-lg flex items-center justify-center">
+              <div className="w-11 h-11 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full overflow-hidden bg-white border-2 border-white/40 shadow-lg flex items-center justify-center">
                 <Image
                   src="/logo.png"
                   alt="A to Z Travels Logo"
