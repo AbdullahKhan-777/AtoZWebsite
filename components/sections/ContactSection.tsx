@@ -97,7 +97,10 @@ export default function ContactSection() {
                     {(card as any).whatsappImg ? (
                       <Image src="/whatsapp.png" alt="WhatsApp" width={24} height={24} />
                     ) : (
-                      <card.icon size={20} />
+                      (() => {
+                        const Icon = card.icon as any;
+                        return <Icon size={20} />;
+                      })()
                     )}
                   </div>
                   <div>
