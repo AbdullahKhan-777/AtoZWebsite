@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { MessageCircle, ChevronDown } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import Image from "next/image";
 import { CONTACT_INFO } from "@/lib/data";
 
@@ -121,9 +121,10 @@ export default function HeroSection() {
             rel="noopener noreferrer"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.97 }}
-            className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#25D366] text-white font-bold text-lg rounded-full shadow-2xl shadow-green-500/30 hover:shadow-green-500/50 transition-all"
+            className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full font-bold text-lg shadow-2xl transition-all"
+            style={{ background: "#ffffff", color: "#25D366", border: "2px solid #25D366", boxShadow: "0 10px 40px rgba(37,211,102,0.25)" }}
           >
-            <MessageCircle size={22} />
+            <Image src="/whatsapp.png" alt="WhatsApp" width={28} height={28} style={{ display: "block" }} />
             WhatsApp Now
           </motion.a>
         </motion.div>

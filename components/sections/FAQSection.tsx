@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown } from "lucide-react";
+import Image from "next/image";
 import { FAQ_ITEMS } from "@/lib/data";
 import SectionHeading from "@/components/ui/SectionHeading";
 import AnimatedSection from "@/components/ui/AnimatedSection";
@@ -94,9 +95,10 @@ export default function FAQSection() {
                 href={CONTACT_INFO.whatsappLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#25D366] text-white font-semibold rounded-full hover:bg-[#20b958] transition-all text-sm"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-white border-2 border-[#25D366] text-[#25D366] font-semibold rounded-full hover:bg-[#25D366] hover:text-white transition-all text-sm"
               >
-                💬 Chat on WhatsApp
+                <Image src="/whatsapp.png" alt="WhatsApp" width={18} height={18} />
+                Chat on WhatsApp
               </a>
               <a
                 href={`mailto:${CONTACT_INFO.email}`}

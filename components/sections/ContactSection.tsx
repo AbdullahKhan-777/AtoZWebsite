@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { motion } from "framer-motion";
 import { Phone, MessageCircle, Mail, Clock, MapPin, Send, CheckCircle } from "lucide-react";
+import Image from "next/image";
 import { CONTACT_INFO } from "@/lib/data";
 import SectionHeading from "@/components/ui/SectionHeading";
 import AnimatedSection from "@/components/ui/AnimatedSection";
@@ -47,11 +48,12 @@ export default function ContactSection() {
       color: "text-primary bg-primary/10",
     },
     {
-      icon: MessageCircle,
+      icon: null,
+      whatsappImg: true,
       label: "WhatsApp",
       value: CONTACT_INFO.whatsapp,
       href: CONTACT_INFO.whatsappLink,
-      color: "text-[#25D366] bg-green-50",
+      color: "text-[#25D366] bg-white border-2 border-[#25D366]",
       external: true,
     },
     {
@@ -92,7 +94,11 @@ export default function ContactSection() {
                   className="flex items-center gap-4 p-5 rounded-2xl bg-[#F8FAFC] border border-gray-100 hover:border-primary/20 hover:shadow-md transition-all group"
                 >
                   <div className={`w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 ${card.color}`}>
-                    <card.icon size={20} />
+                    {(card as any).whatsappImg ? (
+                      <Image src="/whatsapp.png" alt="WhatsApp" width={24} height={24} />
+                    ) : (
+                      <card.icon size={20} />
+                    )}
                   </div>
                   <div>
                     <div className="text-xs font-medium text-gray-500 mb-0.5">{card.label}</div>
@@ -235,7 +241,7 @@ export default function ContactSection() {
                       </>
                     ) : (
                       <>
-                        <Send size={18} />
+                        <Image src="/whatsapp.png" alt="WhatsApp" width={20} height={20} />
                         Send via WhatsApp
                       </>
                     )}

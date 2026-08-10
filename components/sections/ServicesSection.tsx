@@ -94,9 +94,10 @@ export default function ServicesSection() {
               href={CONTACT_INFO.whatsappLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-8 py-3 bg-[#25D366] text-white font-semibold rounded-full hover:bg-[#20b958] transition-all shadow-lg shadow-green-500/20"
+              className="inline-flex items-center gap-2 px-8 py-3 bg-white border-2 border-[#25D366] text-[#25D366] font-semibold rounded-full hover:bg-[#25D366] hover:text-white transition-all shadow-lg shadow-green-500/20"
             >
-              💬 Ask on WhatsApp
+              <Image src="/whatsapp.png" alt="WhatsApp" width={20} height={20} />
+              Ask on WhatsApp
             </a>
           </div>
         </AnimatedSection>

@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 
-import { MessageCircle, Phone, Mail, MapPin, Clock, Share2, Globe, Send, Play } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, Share2, Globe, Send, Play } from "lucide-react";
 import { NAV_LINKS, CONTACT_INFO, SERVICES } from "@/lib/data";
 
 export default function Footer() {
@@ -32,9 +32,9 @@ export default function Footer() {
               href={CONTACT_INFO.whatsappLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-[#25D366] text-white font-semibold rounded-full hover:bg-[#20b958] transition-all"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-white border-2 border-[#25D366] text-[#25D366] font-semibold rounded-full hover:bg-[#25D366] hover:text-white transition-all"
             >
-              <MessageCircle size={16} />
+              <Image src="/whatsapp.png" alt="WhatsApp" width={18} height={18} />
               WhatsApp Now
             </a>
             <a
@@ -138,7 +138,7 @@ export default function Footer() {
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <MessageCircle size={16} className="text-secondary mt-0.5 flex-shrink-0" />
+                <Image src="/whatsapp.png" alt="WhatsApp" width={16} height={16} className="mt-0.5 flex-shrink-0" />
                 <div>
                   <p className="text-xs text-gray-500 mb-0.5">WhatsApp</p>
                   <a href={CONTACT_INFO.whatsappLink} target="_blank" rel="noopener noreferrer" className="text-sm text-gray-300 hover:text-white">
@@ -171,7 +171,17 @@ export default function Footer() {
       <div className="border-t border-gray-800 py-5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-3 text-sm text-gray-500">
           <p>© {year} {CONTACT_INFO.businessName}. All rights reserved.</p>
-          <p>Designed with ❤️ for seamless travel experiences</p>
+          <p>
+            Designed &amp; Developed by{" "}
+            <a
+              href="https://www.aizlux.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-secondary hover:text-white transition-colors"
+            >
+              www.aizlux.com
+            </a>
+          </p>
         </div>
       </div>
     </footer>

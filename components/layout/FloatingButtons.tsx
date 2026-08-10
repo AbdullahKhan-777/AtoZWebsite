@@ -2,7 +2,8 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { MessageCircle, Phone, ArrowUp } from "lucide-react";
+import { Phone, ArrowUp } from "lucide-react";
+import Image from "next/image";
 import { CONTACT_INFO } from "@/lib/data";
 
 export default function FloatingButtons() {
@@ -29,9 +30,9 @@ export default function FloatingButtons() {
         transition={{ delay: 1.5, type: "spring", stiffness: 200 }}
         whileHover={{ scale: 1.1 }}
         whileTap={{ scale: 0.95 }}
-        className="fixed bottom-24 right-5 z-50 w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center shadow-xl shadow-green-500/30"
+        className="fixed bottom-24 right-5 z-50 w-14 h-14 bg-white rounded-full flex items-center justify-center shadow-xl shadow-green-500/30"
       >
-        <MessageCircle size={26} className="text-white" />
+        <Image src="/whatsapp.png" alt="WhatsApp" width={32} height={32} />
         {/* Pulse Ring */}
         <span className="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-30" />
       </motion.a>

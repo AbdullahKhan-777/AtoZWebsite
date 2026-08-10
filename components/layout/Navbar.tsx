@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Phone, MessageCircle } from "lucide-react";
+import { Menu, X, Phone } from "lucide-react";
 import Image from "next/image";
 import { NAV_LINKS, CONTACT_INFO } from "@/lib/data";
 
@@ -128,9 +128,9 @@ export default function Navbar() {
                 href={CONTACT_INFO.whatsappLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#25D366] text-white hover:bg-[#20b958] transition-all duration-200 text-sm font-semibold shadow-lg shadow-green-500/20"
+              className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white border-2 border-[#25D366] text-[#25D366] hover:bg-[#25D366] hover:text-white transition-all duration-200 text-sm font-semibold shadow-lg shadow-green-500/20"
               >
-                <MessageCircle size={14} />
+                <Image src="/whatsapp.png" alt="WhatsApp" width={18} height={18} />
                 WhatsApp
               </a>
             </div>
@@ -226,9 +226,9 @@ export default function Navbar() {
                   href={CONTACT_INFO.whatsappLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 py-3 rounded-xl bg-[#25D366] text-white font-semibold text-sm"
+                  className="flex items-center justify-center gap-2 py-3 rounded-xl bg-white border-2 border-[#25D366] text-[#25D366] font-semibold text-sm"
                 >
-                  <MessageCircle size={16} />
+                  <Image src="/whatsapp.png" alt="WhatsApp" width={20} height={20} />
                   WhatsApp Us
                 </a>
               </div>
